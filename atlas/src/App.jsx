@@ -1,5 +1,5 @@
 import { Navigate, Route, Routes } from 'react-router-dom';
-import Layout from './components/Layout/Layout';
+import Layout from './components/Layout';
 import EpisodesPage from './pages/EpisodesPage/EpisodesPage';
 import EpisodeDetailPage from './pages/EpisodeDetailPage/EpisodeDetailPage';
 import CharactersPage from './pages/CharactersPage/CharactersPage';
