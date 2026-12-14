@@ -11,7 +11,6 @@ import NotFoundPage from './pages/NotFoundPage/NotFoundPage';
 export default function App() {
   return (
     <HashRouter>
-      <Routes>
         <Route element={<Layout />}>
           <Route index element={<Navigate to="/episodes" replace />} />
           <Route path="episodes" element={<EpisodesPage />} />
@@ -22,7 +21,6 @@ export default function App() {
           <Route path="locations/:id" element={<LocationDetailPage />} />
           <Route path="*" element={<NotFoundPage />} />
         </Route>
-      </Routes>
     </HashRouter>
   );
 }
