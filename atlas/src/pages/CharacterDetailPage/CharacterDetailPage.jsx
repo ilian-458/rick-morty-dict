@@ -1,7 +1,7 @@
 import { Link, useParams } from 'react-router-dom';
 import { useFetch } from '../../hooks/useFetch';
 import { ApiError, getOne } from '../../services/api';
-import AsyncState from '../../components/AsyncState/AsyncState';
+import AsyncState from '../../components/AsyncState';
 import DetailHero from '../../components/DetailHero/DetailHero';
 import NotFound from '../../components/NotFound/NotFound';
 import StatusBadge from '../../components/StatusBadge/StatusBadge';

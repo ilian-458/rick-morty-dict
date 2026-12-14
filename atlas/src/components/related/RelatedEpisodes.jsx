@@ -1,8 +1,8 @@
 import { useId } from 'react';
 import { useRelatedList } from '../../hooks/useRelatedList';
-import AsyncState from '../AsyncState/AsyncState';
+import AsyncState from '../AsyncState';
 import CardGrid from '../CardGrid/CardGrid';
-import EmptyState from '../EmptyState/EmptyState';
+import EmptyState from '../EmptyState';
 import LoadMore from '../LoadMore/LoadMore';
 import EpisodeCard from '../cards/EpisodeCard';
 import './related.css';
