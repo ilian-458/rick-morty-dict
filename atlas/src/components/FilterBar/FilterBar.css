@@ -1,0 +1,12 @@
+.filter-bar {
+  display: flex; flex-wrap: wrap; align-items: end; gap: var(--space-4);
+  margin-bottom: var(--space-6); padding-bottom: var(--space-5); border-bottom: 1px solid var(--border);
+}
+.field { display: grid; gap: var(--space-1); flex: 1 1 12rem; }
+.field:first-child { flex-basis: 18rem; }
+.field label { font-size: var(--step--1); font-weight: 700; color: var(--text-muted); }
+.field input, .field select {
+  padding: var(--space-3) var(--space-4);
+  background: var(--surface); border: 1px solid var(--border-strong); border-radius: var(--radius-s);
+}
+.field input:focus-visible, .field select:focus-visible { border-color: var(--accent); }

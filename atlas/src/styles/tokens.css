@@ -1,0 +1,49 @@
+:root {
+  color-scheme: dark;
+
+  /* Neutres teintés vert-bleu : jamais de #000 ni de #fff purs */
+  --bg: oklch(16% 0.014 200);
+  --surface: oklch(20.5% 0.017 200);
+  --surface-raised: oklch(24.5% 0.02 200);
+  --border: oklch(31% 0.02 200);
+  --border-strong: oklch(42% 0.025 195);
+  --text: oklch(94% 0.012 180);
+  --text-muted: oklch(73% 0.02 190);
+
+  /* Accent unique : vert portail, réservé aux actions et à l'état actif */
+  --accent: oklch(85% 0.19 135);
+  --accent-hover: oklch(91% 0.2 135);
+  --on-accent: oklch(22% 0.05 140);
+
+  /* Statuts */
+  --alive: oklch(80% 0.16 145);
+  --dead: oklch(70% 0.15 25);
+  --unknown: oklch(72% 0.02 200);
+
+  --font-display: 'Bricolage Grotesque', ui-sans-serif, sans-serif;
+  --font-body: 'Atkinson Hyperlegible', ui-sans-serif, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  /* Échelle modulaire fluide (~1.2 → 1.25) */
+  --step--1: clamp(0.83rem, 0.8rem + 0.15vw, 0.9rem);
+  --step-0: clamp(1rem, 0.96rem + 0.2vw, 1.1rem);
+  --step-1: clamp(1.2rem, 1.1rem + 0.45vw, 1.45rem);
+  --step-2: clamp(1.44rem, 1.25rem + 0.9vw, 1.95rem);
+  --step-3: clamp(1.75rem, 1.4rem + 1.6vw, 2.6rem);
+  --step-4: clamp(2.1rem, 1.5rem + 2.8vw, 3.6rem);
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4.5rem;
+
+  --radius-s: 6px;
+  --radius-m: 12px;
+  --radius-pill: 999px;
+  --container: 74rem;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}

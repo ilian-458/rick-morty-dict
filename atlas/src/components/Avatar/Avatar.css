@@ -1,0 +1,8 @@
+.avatar-error {
+  display: grid; place-content: center; gap: var(--space-2);
+  aspect-ratio: 1; text-align: center; padding: var(--space-4);
+  background: var(--surface-raised); color: var(--text-muted); font-size: var(--step--1);
+}
+.avatar-error-hint { font-size: 0.85em; }
+/* Au-dessus du lien de la carte (.card-link::after couvre toute la carte) */
+.avatar-retry { position: relative; z-index: 1; justify-self: center; padding: var(--space-2) var(--space-4); }

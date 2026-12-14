@@ -1,0 +1,7 @@
+.skeleton-card {
+  min-height: 12rem; border-radius: var(--radius-m);
+  background: linear-gradient(100deg, var(--surface) 40%, var(--surface-raised) 50%, var(--surface) 60%);
+  background-size: 200% 100%;
+  animation: shimmer 1.4s linear infinite;
+}
+@keyframes shimmer { to { background-position: -200% 0; } }

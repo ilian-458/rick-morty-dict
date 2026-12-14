@@ -1,0 +1,6 @@
+.error-message {
+  display: grid; gap: var(--space-3); justify-items: start;
+  padding: var(--space-5); border: 1px solid var(--dead); border-radius: var(--radius-m);
+  background: color-mix(in oklch, var(--dead) 10%, var(--surface));
+}
+.error-message-title { font-family: var(--font-display); font-size: var(--step-1); font-weight: 700; }

@@ -1,0 +1,25 @@
+.navbar {
+  position: sticky; top: 0; z-index: 10;
+  background: color-mix(in oklch, var(--bg) 92%, transparent);
+  border-bottom: 1px solid var(--border);
+}
+.navbar-inner {
+  width: min(100% - 2 * var(--space-5), var(--container)); margin-inline: auto;
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: var(--space-3) var(--space-6); padding-block: var(--space-3);
+}
+.navbar-brand {
+  font-family: var(--font-display); font-size: var(--step-1); font-weight: 800;
+  color: var(--text); text-decoration: none;
+}
+.navbar-brand:hover { color: var(--text); }
+.navbar-brand-sub { color: var(--accent); font-weight: 600; }
+.navbar-links { display: flex; gap: var(--space-1); }
+.navbar-link {
+  display: block; padding: var(--space-2) var(--space-4);
+  color: var(--text-muted); font-weight: 700; text-decoration: none;
+  border-radius: var(--radius-s);
+  transition: color 160ms var(--ease-out), box-shadow 160ms var(--ease-out);
+}
+.navbar-link:hover { color: var(--text); }
+.navbar-link[aria-current='page'] { color: var(--text); box-shadow: inset 0 -3px 0 var(--accent); }

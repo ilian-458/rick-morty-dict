@@ -1,0 +1,5 @@
+.status-badge { display: inline-flex; align-items: center; gap: var(--space-2); font-size: var(--step--1); font-weight: 700; }
+.status-badge::before { content: ''; width: 0.55em; height: 0.55em; border-radius: 50%; background: currentColor; }
+.status-alive { color: var(--alive); }
+.status-dead { color: var(--dead); }
+.status-unknown { color: var(--unknown); }

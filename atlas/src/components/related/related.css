@@ -1,0 +1,5 @@
+.related { margin-top: var(--space-7); }
+.related-title { font-size: var(--step-2); margin-bottom: var(--space-4); }
+.related-count { color: var(--text-muted); font-family: var(--font-body); font-weight: 400; }
+.related-note { color: var(--text-muted); margin-bottom: var(--space-3); }
+.related .load-more { margin-top: var(--space-5); }
